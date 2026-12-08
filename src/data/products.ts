@@ -143,7 +143,7 @@ export const PRODUCTS: Product[] = [
     priceFormatted: '980৳',
     category: ['eid-exclusive-2026', 'eid-collection-2026', 'katan-panjabi'],
     colorKey: 'teal',
-    image: '/src/assets/images/panjabi_dark_teal_1796714062705.jpg',
+    image: 'assets/images/panjabi_dark_teal_1796714062705.jpg',
     fabric: '১০০% প্রিমিয়াম কটন জ্যাকার্ড (Self-Textured)',
     colorBn: 'ডার্ক টিল (Dark Teal)',
     descriptionBn:
@@ -161,7 +161,7 @@ export const PRODUCTS: Product[] = [
     priceFormatted: '980৳',
     category: ['eid-exclusive-2026', 'eid-collection-2026', 'katan-panjabi'],
     colorKey: 'purple',
-    image: '/src/assets/images/panjabi_purple_maroon_1796714059767.jpg',
+    image: 'assets/images/panjabi_purple_maroon_1796714059767.jpg',
     fabric: '১০০% প্রিমিয়াম কটন জ্যাকার্ড (Self-Textured)',
     colorBn: 'পার্পেল (Purple)',
     descriptionBn:
@@ -179,7 +179,7 @@ export const PRODUCTS: Product[] = [
     priceFormatted: '1,380৳',
     category: ['eid-exclusive-2026', 'eid-collection-2026', 'print-panjabi'],
     colorKey: 'ash',
-    image: '/src/assets/images/panjabi_ash_grey_1796714062685.jpg',
+    image: 'assets/images/panjabi_ash_grey_1796714062685.jpg',
     fabric: 'ইম্পোর্টেড জ্যামিতিক ওভেন কটন',
     colorBn: 'এ্যাস (Ash Grey)',
     descriptionBn:
@@ -197,7 +197,7 @@ export const PRODUCTS: Product[] = [
     priceFormatted: '1,380৳',
     category: ['eid-exclusive-2026', 'eid-collection-2026', 'katan-panjabi'],
     colorKey: 'purple',
-    image: '/src/assets/images/panjabi_deep_purple_348_1796714484559.jpg',
+    image: 'assets/images/panjabi_deep_purple_348_1796714484559.jpg',
     fabric: 'ইম্পোর্টেড প্রিমিয়াম কাতান-কটন ব্লেন্ড',
     colorBn: 'ডিপ পার্পেল (Deep Plum)',
     descriptionBn:
@@ -215,7 +215,7 @@ export const PRODUCTS: Product[] = [
     priceFormatted: '990৳',
     category: ['eid-exclusive-2026', 'eid-collection-2026', 'embroidery-panjabi'],
     colorKey: 'white',
-    image: '/src/assets/images/panjabi_white_chikan_1796714062685.jpg',
+    image: 'assets/images/panjabi_white_chikan_1796714062685.jpg',
     fabric: 'পিওর কটন চিকনকারি এমব্রয়ডারি',
     colorBn: 'শুভ্র সাদা (Pure White)',
     descriptionBn:
@@ -233,7 +233,7 @@ export const PRODUCTS: Product[] = [
     priceFormatted: '1,180৳',
     category: ['eid-exclusive-2026', 'eid-collection-2026', 'embroidery-panjabi'],
     colorKey: 'navy',
-    image: '/src/assets/images/panjabi_navy_343_clean_1796714485439.jpg',
+    image: 'assets/images/panjabi_navy_343_clean_1796714485439.jpg',
     fabric: '১০০% সুতি কটন ও সূক্ষ্ম সুতার এমব্রয়ডারি',
     colorBn: 'নেভী ব্লু (Navy Blue)',
     descriptionBn:
@@ -251,7 +251,7 @@ export const PRODUCTS: Product[] = [
     priceFormatted: '1,250৳',
     category: ['eid-collection-2026', 'katan-panjabi'],
     colorKey: 'black',
-    image: '/src/assets/images/panjabi_black_collar_341_1796714485485.jpg',
+    image: 'assets/images/panjabi_black_collar_341_1796714485485.jpg',
     fabric: 'রয়্যাল কাতান সিল্ক-কটন ব্লেন্ড',
     colorBn: 'জেট ব্ল্যাক (Jet Black)',
     descriptionBn:
@@ -269,7 +269,7 @@ export const PRODUCTS: Product[] = [
     priceFormatted: '1,650৳',
     category: ['eid-collection-2026', 'premium-koti'],
     colorKey: 'ash',
-    image: '/src/assets/images/panjabi_koti_ash_338_1796714486062.jpg',
+    image: 'assets/images/panjabi_koti_ash_338_1796714486062.jpg',
     fabric: 'হ্যান্ডলুম ভিসকস ও প্রিমিয়াম কোটি ফিনিশ',
     colorBn: 'সিলভার এ্যাস (Silver Ash)',
     descriptionBn:
@@ -287,7 +287,7 @@ export const PRODUCTS: Product[] = [
     priceFormatted: '1,090৳',
     category: ['eid-collection-2026', 'print-panjabi'],
     colorKey: 'navy',
-    image: '/src/assets/images/panjabi_print_royal_335_1796714487796.jpg',
+    image: 'assets/images/panjabi_print_royal_335_1796714487796.jpg',
     fabric: 'সফট ডিজিটাল প্রিন্ট কটন',
     colorBn: 'রয়্যাল ব্লু (Royal Blue)',
     descriptionBn:
@@ -305,7 +305,7 @@ export const PRODUCTS: Product[] = [
     priceFormatted: '1,580৳',
     category: ['eid-collection-2026', 'premium-koti'],
     colorKey: 'maroon',
-    image: '/src/assets/images/panjabi_koti_maroon_332_1796714485949.jpg',
+    image: 'assets/images/panjabi_koti_maroon_332_1796714485949.jpg',
     fabric: 'হেভি টেক্সচারড প্রিমিয়াম কটন',
     colorBn: 'রয়্যাল মেরুন (Royal Maroon)',
     descriptionBn:
@@ -334,7 +334,7 @@ export const COMBO_OFFERS: ComboOffer[] = [
       priceFormatted: '1,280৳',
       category: ['eid-exclusive-2026'],
       colorKey: 'teal',
-      image: '/src/assets/images/panjabi_dark_teal_1796714062705.jpg',
+      image: 'assets/images/panjabi_dark_teal_1796714062705.jpg',
       fabric: 'প্রিমিয়াম কটন জ্যাকার্ড + সফট টুইল কটন পায়জামা',
       colorBn: 'ডার্ক টিল ও সাদা',
       descriptionBn: 'একটি ডার্ক টিল পাঞ্জাবী (কোড ৩৫১) ও ম্যাচিং প্রিমিয়াম সুতি পায়জামা কমপ্লিট কম্বো প্যাকেজ।',
@@ -370,7 +370,7 @@ export const COMBO_OFFERS: ComboOffer[] = [
       priceFormatted: '1,750৳',
       category: ['eid-exclusive-2026'],
       colorKey: 'white',
-      image: '/src/assets/images/panjabi_white_chikan_1796714062685.jpg',
+      image: 'assets/images/panjabi_white_chikan_1796714062685.jpg',
       fabric: 'কটন জ্যাকার্ড + পিওর কটন চিকনকারি',
       colorBn: 'টিল ও সাদা (২ পিস)',
       descriptionBn: 'পরিবারের দুইজনের জন্য অথবা সকাল ও বিকেলের দুই বেলার ঈদ লুকের সেরা ডুয়ো কম্বো।',
@@ -390,7 +390,7 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
     rating: 5,
     comment: 'ছবির সাথে কালার ও জ্যাকার্ড কাপড় ১০০% মিলেছে। ৪২ সাইজ অর্ডার করেছিলাম, ফিটিং একদম পারফেক্ট হয়েছে।',
     dateBn: '২ দিন আগে',
-    image: '/src/assets/images/panjabi_dark_teal_1796714062705.jpg',
+    image: 'assets/images/panjabi_dark_teal_1796714062705.jpg',
   },
   {
     id: 'rev-2',
@@ -401,7 +401,7 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
     rating: 5,
     comment: 'চিকনকারি কাজ আর গলার মেরুন এমব্রয়ডারি অসাধারণ। চট্টগ্রামে ৩ দিনের মধ্যেই ক্যাশ অন ডেলিভারিতে হাতে পেয়েছি।',
     dateBn: '৪ দিন আগে',
-    image: '/src/assets/images/panjabi_white_chikan_1796714062685.jpg',
+    image: 'assets/images/panjabi_white_chikan_1796714062685.jpg',
   },
   {
     id: 'rev-3',
@@ -412,7 +412,7 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
     rating: 5,
     comment: 'আগে ভাবতাম অনলাইনে কোটির মাপ ঠিক থাকে না, কিন্তু সাইজ হেল্পার ব্যবহার করে XL নিয়েছি—বোনের বিয়েতে সবাই প্রশংসা করেছে।',
     dateBn: '১ সপ্তাহ আগে',
-    image: '/src/assets/images/panjabi_koti_ash_338_1796714486062.jpg',
+    image: 'assets/images/panjabi_koti_ash_338_1796714486062.jpg',
   },
   {
     id: 'rev-4',
@@ -423,6 +423,6 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
     rating: 5,
     comment: 'গরমে পরার জন্য খুবই আরামদায়ক সুতি কাপড়। সেলাই ও বাটন কোয়ালিটি দামের তুলনায় অনেক ভালো।',
     dateBn: '১ সপ্তাহ আগে',
-    image: '/src/assets/images/panjabi_navy_343_clean_1796714485439.jpg',
+    image: 'assets/images/panjabi_navy_343_clean_1796714485439.jpg',
   },
 ];

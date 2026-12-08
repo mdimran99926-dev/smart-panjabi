@@ -25,7 +25,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onShopNow }) => {
         <div className="relative aspect-[16/8.2] sm:aspect-[16/6.5] md:aspect-[16/5.4] w-full bg-gradient-to-r from-[#eef7d6] via-[#f7f7e0] to-[#dcecb2]">
           {!imgError ? (
             <img
-              src="/src/assets/images/hero_panjabi_umrah_1796714058759.jpg"
+              src="assets/images/hero_panjabi_umrah_1796714058759.jpg"
               alt="Smart Panjabi Shop Eid & Umrah Campaign"
               referrerPolicy="no-referrer"
               onError={() => setImgError(true)}
